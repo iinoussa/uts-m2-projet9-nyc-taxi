@@ -1,2 +1,13 @@
+# Données brutes et traitées (lourdes)
+data/raw/*.parquet
+data/raw/*.csv
+data/processed/
 
-.Rproj.user
+# Fichiers temporaires R / RStudio / Python / VS Code
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+__pycache__/
+*.pyc
+.vscode/
